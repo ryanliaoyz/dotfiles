@@ -3,13 +3,7 @@
   "agents": {
     "plan": {
       "description": "Architecture planning, math/logic design, and security review",
-      "model": "openai/gpt-6-astra",
-      "permission": {
-        "edit": {
-          "*": "deny",
-          "TASK.md": "allow"
-        }
-      }
+      "model": "openai/gpt-6-astra"
     },
     "build": {
       "description": "Primary multi-file code implementation and test execution",
@@ -20,7 +14,10 @@
     }
   },
   "compaction": {
-    "buffer": 800000
+    "buffer": "50%",
+    "keep": {
+      "tokens": 30000
+    }
   },
   "tool_output": {
     "max_lines": 300,
