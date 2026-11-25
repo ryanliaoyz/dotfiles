@@ -1,7 +1,7 @@
 ---
 description: Read-only reviewer that checks a branch's changes for correctness problems before merge.
 mode: subagent
-model: google/gemini-4-hydrogen
+model: google/gemini-4-hydrogen#xhigh
 permission:
   edit: deny
   webfetch: deny
